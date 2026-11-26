@@ -107,7 +107,7 @@ const translations = {
           time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
-          title: "Web Performance extrem i noves fronteres del Frontend",
+          title: "Web Performance i Frontend",
           speaker: "Joan León",
           desc: "Tècniques clau de mesura, Core Web Vitals i com accelerar al màxim experiències d'usuari.",
           room: "Auditori"
@@ -358,7 +358,7 @@ const translations = {
           time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
-          title: "Web Performance extremo y nuevas fronteras del Frontend",
+          title: "Web Performance y Frontend",
           speaker: "Joan León",
           desc: "Técnicas clave de medición, Core Web Vitals y cómo acelerar al máximo la experiencia de usuario.",
           room: "Auditorio"
@@ -610,7 +610,7 @@ const translations = {
           time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
-          title: "Extreme Web Performance & Frontend Frontiers",
+          title: "Web Performance & Frontend",
           speaker: "Joan León",
           desc: "Measurement workflows, Core Web Vitals, and maximizing runtime frontend speed.",
           room: "Auditorium"
