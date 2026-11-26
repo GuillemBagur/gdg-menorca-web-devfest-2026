@@ -2,8 +2,8 @@
 
 let currentLang = localStorage.getItem('dfm_lang') || 'ca';
 
-// Event date: Friday, 18 December 2026 at 16:15 CET
-const EVENT_DATE = new Date('2026-12-18T16:15:00+01:00').getTime();
+// Event date: Friday, 18 December 2026 at 16:30 CET
+const EVENT_DATE = new Date('2026-12-18T16:30:00+01:00').getTime();
 
 document.addEventListener('DOMContentLoaded', () => {
   initLanguage();
@@ -427,8 +427,8 @@ function initCalendarLink() {
     "DevFest Menorca al Centre Bit. 4 experts en Cloud, Web, Mobile i Product, Vibecoding Lounge amb Google AI Studio i networking amb càtering."
   );
   const location = encodeURIComponent("Centre Bit Menorca, Av. des Camp Verd, 4, 07730 Alaior, Illes Balears");
-  // Friday 18 Dec 2026 16:15 to 22:30 CET (15:15Z to 21:30Z)
-  const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=20261218T151500Z/20261218T213000Z&details=${details}&location=${location}&sf=true&output=xml`;
+  // Friday 18 Dec 2026 16:30 to 22:30 CET (15:30Z to 21:30Z)
+  const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${title}&dates=20261218T153000Z/20261218T213000Z&details=${details}&location=${location}&sf=true&output=xml`;
 
   calBtn.href = gcalUrl;
   calBtn.target = "_blank";

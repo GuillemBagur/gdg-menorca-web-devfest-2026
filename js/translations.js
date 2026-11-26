@@ -17,7 +17,7 @@ const translations = {
       ctaPrimary: "Reserva la teva plaça de franc",
       ctaSecondary: "Explora el Programa",
       dateLabel: "Divendres, 18 de Desembre",
-      timeLabel: "Capvespre (16:15h - 22:30h)",
+      timeLabel: "Capvespre (16:30h - 22:30h)",
       venueLabel: "Centre Bit Menorca, Alaior",
       stats: {
         speakers: "4 Ponents TOP",
@@ -30,7 +30,7 @@ const translations = {
     },
     countdown: {
       title: "Comença el compte enrere pel DevFest Menorca",
-      subtitle: "Divendres, 18 de Desembre 2026 • 16:15 CET",
+      subtitle: "Divendres, 18 de Desembre 2026 • 16:30 CET",
       days: "Dies",
       hours: "Hores",
       minutes: "Minuts",
@@ -79,15 +79,15 @@ const translations = {
       sessionHint: "En sol·licitar l'entrada se't demanarà en quina sessió del Vibecoding Lounge vols participar.",
       talks: [
         {
-          time: "16:15 - 17:00",
-          duration: "45 min",
+          time: "16:30 - 16:45",
+          duration: "15 min",
           category: "social",
           title: "Acollida, acreditacions i benvinguda",
           desc: "Arribada al Centre Bit Menorca, lliurament d'acreditacions i primers contactes.",
           room: "Hall Principal"
         },
         {
-          time: "17:00 - 17:15",
+          time: "16:45 - 17:00",
           duration: "15 min",
           category: "keynote",
           title: "Obertura oficial del DevFest Menorca",
@@ -95,7 +95,7 @@ const translations = {
           room: "Auditori"
         },
         {
-          time: "17:15 - 17:55",
+          time: "17:00 - 17:40",
           duration: "40 min",
           category: "keynote",
           title: "Google Cloud & Arquitectura Moderna",
@@ -104,7 +104,7 @@ const translations = {
           room: "Auditori"
         },
         {
-          time: "17:55 - 18:35",
+          time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
           title: "Web Performance extrem i noves fronteres del Frontend",
@@ -113,7 +113,7 @@ const translations = {
           room: "Auditori"
         },
         {
-          time: "18:35 - 18:50",
+          time: "18:20 - 18:35",
           duration: "15 min",
           category: "social",
           title: "Pausa cafè & Espai Networking",
@@ -121,7 +121,7 @@ const translations = {
           room: "Zona Lounge"
         },
         {
-          time: "18:50 - 19:30",
+          time: "18:35 - 19:15",
           duration: "40 min",
           category: "keynote",
           title: "Arquitectura Multiplataforma Web & Mòbil",
@@ -130,7 +130,7 @@ const translations = {
           room: "Auditori"
         },
         {
-          time: "19:30 - 20:10",
+          time: "19:15 - 19:55",
           duration: "40 min",
           category: "keynote",
           title: "Tech Product Management a escala global",
@@ -139,7 +139,7 @@ const translations = {
           room: "Auditori"
         },
         {
-          time: "20:10 - 20:25",
+          time: "19:55 - 20:10",
           duration: "15 min",
           category: "keynote",
           title: "Conclusions, taula de preguntes i agraïments",
@@ -147,8 +147,8 @@ const translations = {
           room: "Auditori"
         },
         {
-          time: "20:30 - 22:30",
-          duration: "120 min",
+          time: "20:15 - 22:30",
+          duration: "135 min",
           category: "social",
           title: "Cloenda: Càtering & Networking",
           desc: "Acabam la jornada en un ambient relaxat: càtering, begudes i temps per conversar amb ponents i assistents.",
@@ -157,7 +157,7 @@ const translations = {
       ],
       vibeSessions: [
         {
-          time: "17:30 - 18:30",
+          time: "17:15 - 18:15",
           duration: "60 min",
           category: "vibe",
           title: "Vibecoding Lounge - Sessió 1",
@@ -166,7 +166,7 @@ const translations = {
           room: "Plaça Bit (1r pis)"
         },
         {
-          time: "18:50 - 19:50",
+          time: "18:35 - 19:35",
           duration: "60 min",
           category: "vibe",
           title: "Vibecoding Lounge - Sessió 2",
@@ -203,7 +203,7 @@ const translations = {
         },
         {
           q: "Puc assistir només a una part de l'esdeveniment?",
-          a: "Tot i que recomanam viure l'experiència completa des de les 16:15h, pots incorporar-te segons la teva disponibilitat horària."
+          a: "Tot i que recomanam viure l'experiència completa des de les 16:30h, pots incorporar-te segons la teva disponibilitat horària."
         },
         {
           q: "Es podrà seguir per streaming si no puc venir presencialment?",
@@ -268,7 +268,7 @@ const translations = {
       ctaPrimary: "Reserva tu plaza gratis",
       ctaSecondary: "Explora el Programa",
       dateLabel: "Viernes, 18 de Diciembre",
-      timeLabel: "Tarde (16:15h - 22:30h)",
+      timeLabel: "Tarde (16:30h - 22:30h)",
       venueLabel: "Centre Bit Menorca, Alaior",
       stats: {
         speakers: "4 Ponentes TOP",
@@ -281,7 +281,7 @@ const translations = {
     },
     countdown: {
       title: "Comienza la cuenta atrás para el DevFest Menorca",
-      subtitle: "Viernes, 18 de Diciembre 2026 • 16:15 CET",
+      subtitle: "Viernes, 18 de Diciembre 2026 • 16:30 CET",
       days: "Días",
       hours: "Horas",
       minutes: "Minutos",
@@ -330,15 +330,15 @@ const translations = {
       sessionHint: "Al solicitar la entrada se te preguntará en qué sesión del Vibecoding Lounge quieres participar.",
       talks: [
         {
-          time: "16:15 - 17:00",
-          duration: "45 min",
+          time: "16:30 - 16:45",
+          duration: "15 min",
           category: "social",
           title: "Acreditaciones y bienvenida",
           desc: "Llegada al Centre Bit Menorca, entrega de acreditaciones y primeros contactos.",
           room: "Hall Principal"
         },
         {
-          time: "17:00 - 17:15",
+          time: "16:45 - 17:00",
           duration: "15 min",
           category: "keynote",
           title: "Apertura oficial del DevFest Menorca",
@@ -346,7 +346,7 @@ const translations = {
           room: "Auditorio"
         },
         {
-          time: "17:15 - 17:55",
+          time: "17:00 - 17:40",
           duration: "40 min",
           category: "keynote",
           title: "Google Cloud & Arquitectura Moderna",
@@ -355,7 +355,7 @@ const translations = {
           room: "Auditorio"
         },
         {
-          time: "17:55 - 18:35",
+          time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
           title: "Web Performance extremo y nuevas fronteras del Frontend",
@@ -364,7 +364,7 @@ const translations = {
           room: "Auditorio"
         },
         {
-          time: "18:35 - 18:50",
+          time: "18:20 - 18:35",
           duration: "15 min",
           category: "social",
           title: "Pausa café & Espacio Networking",
@@ -372,7 +372,7 @@ const translations = {
           room: "Zona Lounge"
         },
         {
-          time: "18:50 - 19:30",
+          time: "18:35 - 19:15",
           duration: "40 min",
           category: "keynote",
           title: "Arquitectura Multiplataforma Web & Mobile",
@@ -381,7 +381,7 @@ const translations = {
           room: "Auditorio"
         },
         {
-          time: "19:30 - 20:10",
+          time: "19:15 - 19:55",
           duration: "40 min",
           category: "keynote",
           title: "Tech Product Management a escala global",
@@ -390,7 +390,7 @@ const translations = {
           room: "Auditorio"
         },
         {
-          time: "20:10 - 20:25",
+          time: "19:55 - 20:10",
           duration: "15 min",
           category: "keynote",
           title: "Conclusiones, mesa de preguntas y agradecimientos",
@@ -398,8 +398,8 @@ const translations = {
           room: "Auditorio"
         },
         {
-          time: "20:30 - 22:30",
-          duration: "120 min",
+          time: "20:15 - 22:30",
+          duration: "135 min",
           category: "social",
           title: "Cierre: Cátering & Networking",
           desc: "Terminamos la jornada en un ambiente relajado: cátering, bebidas y tiempo para conversar con ponentes y asistentes.",
@@ -408,7 +408,7 @@ const translations = {
       ],
       vibeSessions: [
         {
-          time: "17:30 - 18:30",
+          time: "17:15 - 18:15",
           duration: "60 min",
           category: "vibe",
           title: "Vibecoding Lounge - Sesión 1",
@@ -417,7 +417,7 @@ const translations = {
           room: "Plaça Bit (1ª planta)"
         },
         {
-          time: "18:50 - 19:50",
+          time: "18:35 - 19:35",
           duration: "60 min",
           category: "vibe",
           title: "Vibecoding Lounge - Sesión 2",
@@ -520,7 +520,7 @@ const translations = {
       ctaPrimary: "Register for free",
       ctaSecondary: "View Schedule",
       dateLabel: "Friday, December 18",
-      timeLabel: "Evening (4:15 PM - 10:30 PM)",
+      timeLabel: "Evening (4:30 PM - 10:30 PM)",
       venueLabel: "Centre Bit Menorca, Alaior",
       stats: {
         speakers: "4 Top Speakers",
@@ -533,7 +533,7 @@ const translations = {
     },
     countdown: {
       title: "Countdown to DevFest Menorca",
-      subtitle: "Friday, December 18, 2026 • 16:15 CET",
+      subtitle: "Friday, December 18, 2026 • 16:30 CET",
       days: "Days",
       hours: "Hours",
       minutes: "Mins",
@@ -582,15 +582,15 @@ const translations = {
       sessionHint: "When requesting your ticket, you'll be asked which Vibecoding Lounge session you'd like to join.",
       talks: [
         {
-          time: "16:15 - 17:00",
-          duration: "45 min",
+          time: "16:30 - 16:45",
+          duration: "15 min",
           category: "social",
           title: "Check-in & Welcome",
           desc: "Arrive at Centre Bit Menorca, pick up attendee badge, and initial networking.",
           room: "Main Hall"
         },
         {
-          time: "17:00 - 17:15",
+          time: "16:45 - 17:00",
           duration: "15 min",
           category: "keynote",
           title: "Official DevFest Menorca Opening",
@@ -598,7 +598,7 @@ const translations = {
           room: "Auditorium"
         },
         {
-          time: "17:15 - 17:55",
+          time: "17:00 - 17:40",
           duration: "40 min",
           category: "keynote",
           title: "Cloud Architecture & Modern Scalability",
@@ -607,7 +607,7 @@ const translations = {
           room: "Auditorium"
         },
         {
-          time: "17:55 - 18:35",
+          time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
           title: "Extreme Web Performance & Frontend Frontiers",
@@ -616,7 +616,7 @@ const translations = {
           room: "Auditorium"
         },
         {
-          time: "18:35 - 18:50",
+          time: "18:20 - 18:35",
           duration: "15 min",
           category: "social",
           title: "Coffee Break & Networking Space",
@@ -624,7 +624,7 @@ const translations = {
           room: "Lounge Area"
         },
         {
-          time: "18:50 - 19:30",
+          time: "18:35 - 19:15",
           duration: "40 min",
           category: "keynote",
           title: "Cross-Platform Web & Mobile Architecture",
@@ -633,7 +633,7 @@ const translations = {
           room: "Auditorium"
         },
         {
-          time: "19:30 - 20:10",
+          time: "19:15 - 19:55",
           duration: "40 min",
           category: "keynote",
           title: "Tech Product Management at Scale",
@@ -642,7 +642,7 @@ const translations = {
           room: "Auditorium"
         },
         {
-          time: "20:10 - 20:25",
+          time: "19:55 - 20:10",
           duration: "15 min",
           category: "keynote",
           title: "Q&A Panel & Closing Thoughts",
@@ -650,8 +650,8 @@ const translations = {
           room: "Auditorium"
         },
         {
-          time: "20:30 - 22:30",
-          duration: "120 min",
+          time: "20:15 - 22:30",
+          duration: "135 min",
           category: "social",
           title: "Closing: Catering & Networking",
           desc: "We wrap up the day in a relaxed setting: catering, drinks, and time to chat with speakers and attendees.",
@@ -660,7 +660,7 @@ const translations = {
       ],
       vibeSessions: [
         {
-          time: "17:30 - 18:30",
+          time: "17:15 - 18:15",
           duration: "60 min",
           category: "vibe",
           title: "Vibecoding Lounge - Session 1",
@@ -669,7 +669,7 @@ const translations = {
           room: "Plaça Bit (1st Floor)"
         },
         {
-          time: "18:50 - 19:50",
+          time: "18:35 - 19:35",
           duration: "60 min",
           category: "vibe",
           title: "Vibecoding Lounge - Session 2",
