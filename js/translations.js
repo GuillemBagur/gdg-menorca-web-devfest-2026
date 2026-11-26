@@ -17,7 +17,7 @@ const translations = {
       ctaPrimary: "Reserva la teva plaça de franc",
       ctaSecondary: "Explora el Programa",
       dateLabel: "Divendres, 18 de Desembre",
-      timeLabel: "Capvespre (16:30h - 22:30h)",
+      timeLabel: "Capvespre (16:30h - 23:00h)",
       venueLabel: "Centre Bit Menorca, Alaior",
       stats: {
         speakers: "4 Ponents TOP",
@@ -147,8 +147,8 @@ const translations = {
           room: "Auditori"
         },
         {
-          time: "20:15 - 22:30",
-          duration: "135 min",
+          time: "20:15 - 23:00",
+          duration: "165 min",
           category: "social",
           title: "Cloenda: Càtering & Networking",
           desc: "Acabam la jornada en un ambient relaxat: càtering, begudes i temps per conversar amb ponents i assistents.",
@@ -268,7 +268,7 @@ const translations = {
       ctaPrimary: "Reserva tu plaza gratis",
       ctaSecondary: "Explora el Programa",
       dateLabel: "Viernes, 18 de Diciembre",
-      timeLabel: "Tarde (16:30h - 22:30h)",
+      timeLabel: "Tarde (16:30h - 23:00h)",
       venueLabel: "Centre Bit Menorca, Alaior",
       stats: {
         speakers: "4 Ponentes TOP",
@@ -398,8 +398,8 @@ const translations = {
           room: "Auditorio"
         },
         {
-          time: "20:15 - 22:30",
-          duration: "135 min",
+          time: "20:15 - 23:00",
+          duration: "165 min",
           category: "social",
           title: "Cierre: Cátering & Networking",
           desc: "Terminamos la jornada en un ambiente relajado: cátering, bebidas y tiempo para conversar con ponentes y asistentes.",
@@ -520,7 +520,7 @@ const translations = {
       ctaPrimary: "Register for free",
       ctaSecondary: "View Schedule",
       dateLabel: "Friday, December 18",
-      timeLabel: "Evening (4:30 PM - 10:30 PM)",
+      timeLabel: "Evening (4:30 PM - 11:00 PM)",
       venueLabel: "Centre Bit Menorca, Alaior",
       stats: {
         speakers: "4 Top Speakers",
@@ -650,8 +650,8 @@ const translations = {
           room: "Auditorium"
         },
         {
-          time: "20:15 - 22:30",
-          duration: "135 min",
+          time: "20:15 - 23:00",
+          duration: "165 min",
           category: "social",
           title: "Closing: Catering & Networking",
           desc: "We wrap up the day in a relaxed setting: catering, drinks, and time to chat with speakers and attendees.",
