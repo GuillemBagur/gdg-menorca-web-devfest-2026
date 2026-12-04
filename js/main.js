@@ -438,6 +438,7 @@ window.openSpeakerModal = function(speaker) {
 
   modal.classList.remove('hidden');
   modal.classList.add('flex');
+  document.getElementById('speakerModalBody').scrollTop = 0;
   document.body.style.overflow = 'hidden';
 };
 

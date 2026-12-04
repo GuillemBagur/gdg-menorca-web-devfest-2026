@@ -42,13 +42,13 @@ const translations = {
       subtitle: "4 experts de referència en Cloud, Web, Mobile i Product.",
       roles: {
         laura: "Google Developer Expert en Cloud",
-        lauraDesc: "Arquitectura Cloud moderna, escalabilitat i bones pràctiques d'infraestructura amb l'ecosistema de Google Cloud.",
+        lauraDesc: "Com els grans videojocs fan servir Google Cloud per escalar a milions de jugadors, decidir en temps real i sobreviure a llançaments massius.",
         joan: "Google Developer Expert en Web Technologies • FedEx",
-        joanDesc: "Optimització de rendiment web extrem, Core Web Vitals i l'evolució dels estàndards moderns de frontend.",
+        joanDesc: "Més enllà de Lighthouse: traces reals amb DevTools i Perfetto per entendre LCP, INP i CLS, i les APIs modernes que porten el rendiment al següent nivell.",
         victor: "Google Developer Expert Web & Mobile • CTO Capgemini",
-        victorDesc: "Patrons d'arquitectura per a aplicacions mòbils i web a gran escala, integrant ecosistemes moderns.",
+        victorDesc: "Com portar els teus jocs Flutter al 3D sense canviar de motor: grafs d'escena, bucles de renderitzat i rendiment a la GPU amb Impeller.",
         maria: "Tech Product Manager a Iberia (Capitole)",
-        mariaDesc: "Estratègia de producte tecnològic, gestió de complexitat i lideratge de solucions d'alt impacte en entorns globals."
+        mariaDesc: "Product Management aplicat a una comunitat fan: funnel, mètriques, backlog i growth darrere del Pink Pony Club España."
       }
     },
     vibecodingSection: {
@@ -99,10 +99,10 @@ const translations = {
           time: "17:00 - 17:40",
           duration: "40 min",
           category: "keynote",
-          title: "Google Cloud & Arquitectura Moderna",
+          title: "Insert Coin, Play Google Cloud",
           speaker: "Laura Morillo",
-          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Com dissenyar aplicacions resistents i escalables aprofitant les darreres innovacions en cloud computing.",
+          longDesc: "T'has preguntat mai què hi ha darrere d'una partida en línia, de l'anunci que et surt mentre jugues al mòbil o de quan el carrer s'omple de gent caçant criatures virtuals? Darrere de cada victòria i de cada partida hi ha una infraestructura gegant treballant a l'ombra perquè tot funcioni sense petar.\n\nEn aquesta xerrada descobrirem com alguns dels títols més icònics del món dels videojocs utilitzen les eines del núvol de Google per resoldre els seus reptes més grans: des de com clonar sales de combat a l'instant quan es connecten milions de persones alhora, fins a com prendre decisions intel·ligents en temps real o sobreviure al llançament més massiu de la història.\n\nVine a desgranar la tecnologia que sosté les teves partides preferides!",
+          desc: "Com els grans videojocs fan servir Google Cloud per escalar a milions de jugadors, decidir en temps real i sobreviure a llançaments massius.",
           room: "Auditori"
         },
         {
@@ -112,7 +112,7 @@ const translations = {
           title: "Optimització de rendiment web extrem, Core Web Vitals i l'evolució dels estàndards moderns de frontend",
           speaker: "Joan León",
           longDesc: "Quan les eines habituals ja no expliquen per què una pàgina va lenta, cal baixar un nivell. En aquesta xerrada anirem més enllà de la puntuació de Lighthouse. Gravarem traces reals amb el panell Performance de Chrome DevTools i les obrirem a Perfetto per veure què passa al main thread, a la xarxa i al renderitzat, i com tot això acaba afectant LCP, INP i CLS.\n\nA la segona part veurem cap a on evoluciona la plataforma: APIs i patrons moderns que resolen problemes de rendiment que abans necessitaven llibreries o workarounds. També veurem com Modern Web Guidance porta aquestes bones pràctiques, juntament amb les dades de compatibilitat de Baseline, directament als agents de codi.\n\nT'enduràs un mètode per investigar el rendiment a fons i criteris per adoptar estàndards moderns amb seguretat.",
-          desc: "Tècniques clau de mesura, Core Web Vitals i com accelerar al màxim experiències d'usuari.",
+          desc: "Més enllà de Lighthouse: traces reals amb DevTools i Perfetto per entendre LCP, INP i CLS, i les APIs modernes que porten el rendiment al següent nivell.",
           room: "Auditori"
         },
         {
@@ -127,20 +127,20 @@ const translations = {
           time: "18:35 - 19:15",
           duration: "40 min",
           category: "keynote",
-          title: "Arquitectura Multiplataforma Web & Mòbil",
+          title: "Trencant les dues dimensions: gràfics i interacció 3D en jocs Flutter",
           speaker: "Víctor Carreras",
-          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Bones pràctiques en l'articulació de solucions corporatives multiplataforma d'alta exigència.",
+          longDesc: "El desenvolupament de videojocs amb Flutter ha demostrat la seva efectivitat en entorns 2D, però les mecàniques modernes exigeixen cada vegada més profunditat espacial, càmeres dinàmiques i elements tridimensionals. En aquesta xerrada explorarem com traspassar el pla bidimensional sense necessitat d'abandonar l'ecosistema per migrar a motors pesants. Analitzarem patrons d'arquitectura per integrar grafs d'escena 3D, la sincronització dels bucles de renderitzat, la mescla de capes interactives i com treure el màxim rendiment de la GPU amb Impeller per construir experiències híbrides i immersives.",
+          desc: "Com portar els teus jocs Flutter al 3D sense canviar de motor: grafs d'escena, bucles de renderitzat i rendiment a la GPU amb Impeller.",
           room: "Auditori"
         },
         {
           time: "19:15 - 19:55",
           duration: "40 min",
           category: "keynote",
-          title: "Tech Product Management a escala global",
+          title: "Com crear i fer créixer un club de fans com a producte d'èxit",
           speaker: "María Sánchez",
-          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Com alinear visió tecnològica, producte i negoci en ecosistemes d'alt volum i canvi continu.",
+          longDesc: "Si creus que gestionar un club de fans de Chappell Roan consisteix només a pujar edits a TikTok i cridar als concerts, prepara't per a un plot twist. Com a Senior Product Manager, acostumada a prendre decisions basades en dades, vinc a explicar-vos com he aplicat estratègia de Producte (físic i digital) a la creació i l'escalat del Pink Pony Club España.\n\nVeurem com tractar una comunitat fan com si fos un producte digital: des de plantejar el disseny del funnel d'adquisició fins a crear les nostres pròpies mètriques d'èxit. Parlarem de partnerships estratègics, de com prioritzar el backlog de la comunitat basant-nos en el ROI emocional, i de l'estratègia de growth i retenció d'usuaris a través del nostre merchandising de brilli-brilli. A més, tindrem una part pràctica per convertir-te en PM del Pink Pony Club España per un dia.\n\nEn aquesta xerrada, els meus dos mons col·lideixen per demostrar que el Product Management serveix per a tot. Prepareu-vos per a una bona sessió de mètriques i fangirleig!",
+          desc: "Product Management aplicat a una comunitat fan: funnel, mètriques, backlog i growth darrere del Pink Pony Club España.",
           room: "Auditori"
         },
         {
@@ -298,13 +298,13 @@ const translations = {
       subtitle: "4 expertos de referencia en Cloud, Web, Mobile y Product.",
       roles: {
         laura: "Google Developer Expert en Cloud",
-        lauraDesc: "Arquitectura Cloud moderna, escalabilidad y buenas prácticas de infraestructura con el ecosistema de Google Cloud.",
+        lauraDesc: "Cómo los grandes videojuegos usan Google Cloud para escalar a millones de jugadores, decidir en tiempo real y sobrevivir a lanzamientos masivos.",
         joan: "Google Developer Expert en Web Technologies • FedEx",
-        joanDesc: "Optimización de rendimiento web extremo, Core Web Vitals y la evolución de los estándares modernos de frontend.",
+        joanDesc: "Más allá de Lighthouse: trazas reales con DevTools y Perfetto para entender LCP, INP y CLS, y las APIs modernas que llevan el rendimiento al siguiente nivel.",
         victor: "Google Developer Expert Web & Mobile • CTO Capgemini",
-        victorDesc: "Patrones de arquitectura para aplicaciones móviles y web a gran escala, integrando ecosistemas modernos.",
+        victorDesc: "Cómo llevar tus juegos Flutter al 3D sin cambiar de motor: grafos de escena, bucles de renderizado y rendimiento en GPU con Impeller.",
         maria: "Tech Product Manager en Iberia (Capitole)",
-        mariaDesc: "Estrategia de producto tecnológico, gestión de complejidad y liderazgo de soluciones de alto impacto en entornos globales."
+        mariaDesc: "Product Management aplicado a una comunidad fan: funnel, métricas, backlog y growth detrás del Pink Pony Club España."
       }
     },
     vibecodingSection: {
@@ -357,18 +357,18 @@ const translations = {
           category: "keynote",
           title: "Insert Coin, Play Google Cloud",
           speaker: "Laura Morillo",
-          longDesc: "¿Te has preguntado alguna vez qué hay detrás de una partida online, el anuncio que te aparece mientras juegas en tu móvil o cuando se llena la calle de gente cazando criaturas virtuales? Detrás de cada victoria y de partida, hay una infraestructura gigante trabajando en la sombra para que todo funcione sin explotar.\n\nEn esta charla descubriremos cómo algunos de los los títulos más icónicos del mundo del videojuego utilizan las herramientas de la nube de Google para resolver sus mayores desafíos: desde cómo clonar salas de combate al instante cuando se conectan millones de personas a la vez, hasta cómo tomar decisiones inteligentes en tiempo real o sobrevivir al lanzamiento más masivo de la historia.\n\n¡Ven a desgranar la tecnología que sostiene tus partidas favoritas!", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Cómo diseñar aplicaciones resilientes y escalables aprovechando las innovaciones de cloud computing.",
+          longDesc: "¿Te has preguntado alguna vez qué hay detrás de una partida online, el anuncio que te aparece mientras juegas en tu móvil o cuando se llena la calle de gente cazando criaturas virtuales? Detrás de cada victoria y de partida, hay una infraestructura gigante trabajando en la sombra para que todo funcione sin explotar.\n\nEn esta charla descubriremos cómo algunos de los títulos más icónicos del mundo del videojuego utilizan las herramientas de la nube de Google para resolver sus mayores desafíos: desde cómo clonar salas de combate al instante cuando se conectan millones de personas a la vez, hasta cómo tomar decisiones inteligentes en tiempo real o sobrevivir al lanzamiento más masivo de la historia.\n\n¡Ven a desgranar la tecnología que sostiene tus partidas favoritas!",
+          desc: "Cómo los grandes videojuegos usan Google Cloud para escalar a millones de jugadores, decidir en tiempo real y sobrevivir a lanzamientos masivos.",
           room: "Auditorio"
         },
         {
           time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
-          title: "Web Performance y Frontend",
+          title: "Optimización de rendimiento web extremo, Core Web Vitals y la evolución de los estándares modernos de frontend",
           speaker: "Joan León",
-          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Técnicas clave de medición, Core Web Vitals y cómo acelerar al máximo la experiencia de usuario.",
+          longDesc: "Cuando las herramientas habituales ya no explican por qué una página va lenta, hay que bajar un nivel. En esta charla iremos más allá de la puntuación de Lighthouse. Grabaremos trazas reales con el panel Performance de Chrome DevTools y las abriremos en Perfetto para ver qué pasa en el main thread, en la red y en el renderizado, y cómo todo eso acaba afectando a LCP, INP y CLS.\n\nEn la segunda parte veremos hacia dónde evoluciona la plataforma: APIs y patrones modernos que resuelven problemas de rendimiento que antes necesitaban librerías o workarounds. También veremos cómo Modern Web Guidance lleva estas buenas prácticas, junto con los datos de compatibilidad de Baseline, directamente a los agentes de código.\n\nTe llevarás un método para investigar el rendimiento a fondo y criterios para adoptar estándares modernos con seguridad.",
+          desc: "Más allá de Lighthouse: trazas reales con DevTools y Perfetto para entender LCP, INP y CLS, y las APIs modernas que llevan el rendimiento al siguiente nivel.",
           room: "Auditorio"
         },
         {
@@ -385,8 +385,8 @@ const translations = {
           category: "keynote",
           title: "Rompiendo las dos dimensiones: Gráficos e interacción 3D en juegos Flutter",
           speaker: "Víctor Carreras",
-          longDesc: "El desarrollo de videojuegos en Flutter ha demostrado su efectividad en entornos 2D, pero las mecánicas modernas exigen cada vez más profundidad espacial, cámaras dinámicas y elementos tridimensionales. En esta charla exploraremos cómo traspasar el plano bidimensional sin necesidad de abandonar el ecosistema para migrar a motores pesados. Analizaremos patrones de arquitectura para integrar grafos de escena 3D, la sincronización de bucles de renderizado, la mezcla de capas interactivas y cómo exprimir el rendimiento de la GPU con Impeller para construir experiencias híbridas y envolventes.", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Buenas prácticas en la articulación de soluciones corporativas multiplataforma de alta exigencia.",
+          longDesc: "El desarrollo de videojuegos en Flutter ha demostrado su efectividad en entornos 2D, pero las mecánicas modernas exigen cada vez más profundidad espacial, cámaras dinámicas y elementos tridimensionales. En esta charla exploraremos cómo traspasar el plano bidimensional sin necesidad de abandonar el ecosistema para migrar a motores pesados. Analizaremos patrones de arquitectura para integrar grafos de escena 3D, la sincronización de bucles de renderizado, la mezcla de capas interactivas y cómo exprimir el rendimiento de la GPU con Impeller para construir experiencias híbridas y envolventes.",
+          desc: "Cómo llevar tus juegos Flutter al 3D sin cambiar de motor: grafos de escena, bucles de renderizado y rendimiento en GPU con Impeller.",
           room: "Auditorio"
         },
         {
@@ -395,8 +395,8 @@ const translations = {
           category: "keynote",
           title: "Cómo crear y crecer un club de fans como producto de éxito",
           speaker: "María Sánchez",
-          longDesc: "Si crees que gestionar un club de fans de Chappell Roan consiste solo en subir edits a TikTok y gritar en conciertos prepárate para un plot twist. Como Senior Product Manager, acostumbrada a tomar decisiones basadas en datos vengo a contaros cómo he aplicado estrategia de Producto (físico y digital) a la creación y escalado del Pink Pony Club España.\n\nVeremos cómo tratar una comunidad fan como si fuera un producto digital: desde plantear el diseño del funnel de adquisición hasta crear nuestras propias métricas de éxito. Hablaremos de partnerships estratégicos, de cómo priorizar el backlog de la comunidad basándonos en el ROI emocional, y de la estrategia de growth y retención de usuarios a través de nuestro merchandising de brilli-brilli. Además, tendremos una parte práctica para convertirte en PM de Pink Pony Club España por un día.\n\nEn esta charla, mis dos mundos colisionan para demostrar que el Product Management sirve para todo ¡Preparaos para una buena sesión de métricas y fangirleo!", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Cómo alinear visión tecnológica, producto y negocio en ecosistemas de alto impacto y escala.",
+          longDesc: "Si crees que gestionar un club de fans de Chappell Roan consiste solo en subir edits a TikTok y gritar en conciertos prepárate para un plot twist. Como Senior Product Manager, acostumbrada a tomar decisiones basadas en datos vengo a contaros cómo he aplicado estrategia de Producto (físico y digital) a la creación y escalado del Pink Pony Club España.\n\nVeremos cómo tratar una comunidad fan como si fuera un producto digital: desde plantear el diseño del funnel de adquisición hasta crear nuestras propias métricas de éxito. Hablaremos de partnerships estratégicos, de cómo priorizar el backlog de la comunidad basándonos en el ROI emocional, y de la estrategia de growth y retención de usuarios a través de nuestro merchandising de brilli-brilli. Además, tendremos una parte práctica para convertirte en PM de Pink Pony Club España por un día.\n\nEn esta charla, mis dos mundos colisionan para demostrar que el Product Management sirve para todo ¡Preparaos para una buena sesión de métricas y fangirleo!",
+          desc: "Product Management aplicado a una comunidad fan: funnel, métricas, backlog y growth detrás del Pink Pony Club España.",
           room: "Auditorio"
         },
         {
@@ -555,13 +555,13 @@ const translations = {
       subtitle: "4 leading experts in Cloud, Web, Mobile and Product.",
       roles: {
         laura: "Google Developer Expert in Cloud",
-        lauraDesc: "Modern cloud architecture, serverless resilience, and infrastructure best practices on Google Cloud.",
+        lauraDesc: "How the biggest games use Google Cloud to scale to millions of players, make real-time decisions and survive massive launches.",
         joan: "Google Developer Expert in Web Technologies • FedEx",
-        joanDesc: "Cutting-edge web performance optimization, Core Web Vitals, and next-gen browser platform capabilities.",
+        joanDesc: "Beyond Lighthouse: real traces with DevTools and Perfetto to understand LCP, INP and CLS, plus the modern APIs taking performance to the next level.",
         victor: "Google Developer Expert in Web & Mobile • CTO Capgemini",
-        victorDesc: "Scalable multi-platform architectural patterns for mission-critical web and mobile systems.",
+        victorDesc: "Taking your Flutter games into 3D without switching engines: scene graphs, render loops and GPU performance with Impeller.",
         maria: "Tech Product Manager at Iberia (Capitole)",
-        mariaDesc: "High-impact tech product management, cross-functional engineering leadership, and global scale execution."
+        mariaDesc: "Product management applied to a fan community: the funnel, metrics, backlog and growth behind Pink Pony Club España."
       }
     },
     vibecodingSection: {
@@ -612,20 +612,20 @@ const translations = {
           time: "17:00 - 17:40",
           duration: "40 min",
           category: "keynote",
-          title: "Cloud Architecture & Modern Scalability",
+          title: "Insert Coin, Play Google Cloud",
           speaker: "Laura Morillo",
-          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Building reliable, scalable cloud solutions using modern Google Cloud paradigms.",
+          longDesc: "Have you ever wondered what's behind an online match, the ad that pops up while you're playing on your phone, or the moment the streets fill with people hunting virtual creatures? Behind every victory and every match there's a massive infrastructure working in the shadows to keep everything running without blowing up.\n\nIn this talk we'll discover how some of the most iconic titles in gaming use Google Cloud tools to solve their biggest challenges: from spinning up battle rooms instantly when millions of people connect at once, to making smart decisions in real time or surviving the most massive launch in history.\n\nCome and unpack the technology that powers your favourite games!",
+          desc: "How the biggest games use Google Cloud to scale to millions of players, make real-time decisions and survive massive launches.",
           room: "Auditorium"
         },
         {
           time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
-          title: "Web Performance & Frontend",
+          title: "Extreme web performance optimization, Core Web Vitals and the evolution of modern frontend standards",
           speaker: "Joan León",
-          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Measurement workflows, Core Web Vitals, and maximizing runtime frontend speed.",
+          longDesc: "When the usual tools can no longer explain why a page is slow, you need to go one level deeper. In this talk we'll go beyond the Lighthouse score. We'll record real traces with the Performance panel in Chrome DevTools and open them in Perfetto to see what happens on the main thread, the network and rendering, and how all of it ends up affecting LCP, INP and CLS.\n\nIn the second part we'll look at where the platform is heading: modern APIs and patterns that solve performance problems that used to require libraries or workarounds. We'll also see how Modern Web Guidance brings these best practices, together with Baseline compatibility data, straight into coding agents.\n\nYou'll walk away with a method for investigating performance in depth and criteria for adopting modern standards safely.",
+          desc: "Beyond Lighthouse: real traces with DevTools and Perfetto to understand LCP, INP and CLS, plus the modern APIs taking performance to the next level.",
           room: "Auditorium"
         },
         {
@@ -640,20 +640,20 @@ const translations = {
           time: "18:35 - 19:15",
           duration: "40 min",
           category: "keynote",
-          title: "Cross-Platform Web & Mobile Architecture",
+          title: "Breaking the Second Dimension: 3D Graphics and Interaction in Flutter Games",
           speaker: "Víctor Carreras",
-          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Architectural patterns for enterprise mobile and web systems under demanding conditions.",
+          longDesc: "Game development with Flutter has proven effective in 2D, but modern mechanics increasingly demand spatial depth, dynamic cameras and three-dimensional elements. In this talk we'll explore how to break through the 2D plane without leaving the ecosystem for heavyweight engines. We'll look at architecture patterns for integrating 3D scene graphs, synchronizing render loops, blending interactive layers and squeezing the most out of the GPU with Impeller to build immersive hybrid experiences.",
+          desc: "Taking your Flutter games into 3D without switching engines: scene graphs, render loops and GPU performance with Impeller.",
           room: "Auditorium"
         },
         {
           time: "19:15 - 19:55",
           duration: "40 min",
           category: "keynote",
-          title: "Tech Product Management at Scale",
+          title: "How to Build and Grow a Fan Club as a Successful Product",
           speaker: "María Sánchez",
-          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
-          desc: "Aligning technical roadmap, product delivery, and business scale in global ecosystems.",
+          longDesc: "If you think running a Chappell Roan fan club is just about posting edits on TikTok and screaming at concerts, get ready for a plot twist. As a Senior Product Manager used to making data-driven decisions, I'll show you how I applied Product strategy (physical and digital) to creating and scaling Pink Pony Club España.\n\nWe'll look at how to treat a fan community as if it were a digital product: from designing the acquisition funnel to defining our own success metrics. We'll talk about strategic partnerships, how to prioritize the community backlog based on emotional ROI, and the growth and user-retention strategy behind our sparkly merch. Plus, there's a hands-on part where you get to be PM of Pink Pony Club España for a day.\n\nIn this talk my two worlds collide to prove that Product Management works for everything. Get ready for a good dose of metrics and fangirling!",
+          desc: "Product management applied to a fan community: the funnel, metrics, backlog and growth behind Pink Pony Club España.",
           room: "Auditorium"
         },
         {
