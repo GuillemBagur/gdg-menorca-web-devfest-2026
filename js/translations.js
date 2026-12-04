@@ -76,6 +76,7 @@ const translations = {
       vibeTitle: "Vibecoding Lounge · Plaça Bit",
       vibeNote: "En paral·lel a les xerrades · Places limitades amb inscripció prèvia",
       requestTurn: "Sol·licitar torn",
+      moreInfo: "Més info",
       sessionHint: "En sol·licitar l'entrada se't demanarà en quina sessió del Vibecoding Lounge vols participar.",
       talks: [
         {
@@ -100,6 +101,7 @@ const translations = {
           category: "keynote",
           title: "Google Cloud & Arquitectura Moderna",
           speaker: "Laura Morillo",
+          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Com dissenyar aplicacions resistents i escalables aprofitant les darreres innovacions en cloud computing.",
           room: "Auditori"
         },
@@ -107,8 +109,9 @@ const translations = {
           time: "17:40 - 18:20",
           duration: "40 min",
           category: "keynote",
-          title: "Web Performance i Frontend",
+          title: "Optimització de rendiment web extrem, Core Web Vitals i l'evolució dels estàndards moderns de frontend",
           speaker: "Joan León",
+          longDesc: "Quan les eines habituals ja no expliquen per què una pàgina va lenta, cal baixar un nivell. En aquesta xerrada anirem més enllà de la puntuació de Lighthouse. Gravarem traces reals amb el panell Performance de Chrome DevTools i les obrirem a Perfetto per veure què passa al main thread, a la xarxa i al renderitzat, i com tot això acaba afectant LCP, INP i CLS.\n\nA la segona part veurem cap a on evoluciona la plataforma: APIs i patrons moderns que resolen problemes de rendiment que abans necessitaven llibreries o workarounds. També veurem com Modern Web Guidance porta aquestes bones pràctiques, juntament amb les dades de compatibilitat de Baseline, directament als agents de codi.\n\nT'enduràs un mètode per investigar el rendiment a fons i criteris per adoptar estàndards moderns amb seguretat.",
           desc: "Tècniques clau de mesura, Core Web Vitals i com accelerar al màxim experiències d'usuari.",
           room: "Auditori"
         },
@@ -126,6 +129,7 @@ const translations = {
           category: "keynote",
           title: "Arquitectura Multiplataforma Web & Mòbil",
           speaker: "Víctor Carreras",
+          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Bones pràctiques en l'articulació de solucions corporatives multiplataforma d'alta exigència.",
           room: "Auditori"
         },
@@ -135,6 +139,7 @@ const translations = {
           category: "keynote",
           title: "Tech Product Management a escala global",
           speaker: "María Sánchez",
+          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Com alinear visió tecnològica, producte i negoci en ecosistemes d'alt volum i canvi continu.",
           room: "Auditori"
         },
@@ -327,6 +332,7 @@ const translations = {
       vibeTitle: "Vibecoding Lounge · Plaça Bit",
       vibeNote: "En paralelo a las charlas · Plazas limitadas con inscripción previa",
       requestTurn: "Solicitar turno",
+      moreInfo: "Más info",
       sessionHint: "Al solicitar la entrada se te preguntará en qué sesión del Vibecoding Lounge quieres participar.",
       talks: [
         {
@@ -349,8 +355,9 @@ const translations = {
           time: "17:00 - 17:40",
           duration: "40 min",
           category: "keynote",
-          title: "Google Cloud & Arquitectura Moderna",
+          title: "Insert Coin, Play Google Cloud",
           speaker: "Laura Morillo",
+          longDesc: "¿Te has preguntado alguna vez qué hay detrás de una partida online, el anuncio que te aparece mientras juegas en tu móvil o cuando se llena la calle de gente cazando criaturas virtuales? Detrás de cada victoria y de partida, hay una infraestructura gigante trabajando en la sombra para que todo funcione sin explotar.\n\nEn esta charla descubriremos cómo algunos de los los títulos más icónicos del mundo del videojuego utilizan las herramientas de la nube de Google para resolver sus mayores desafíos: desde cómo clonar salas de combate al instante cuando se conectan millones de personas a la vez, hasta cómo tomar decisiones inteligentes en tiempo real o sobrevivir al lanzamiento más masivo de la historia.\n\n¡Ven a desgranar la tecnología que sostiene tus partidas favoritas!", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Cómo diseñar aplicaciones resilientes y escalables aprovechando las innovaciones de cloud computing.",
           room: "Auditorio"
         },
@@ -360,6 +367,7 @@ const translations = {
           category: "keynote",
           title: "Web Performance y Frontend",
           speaker: "Joan León",
+          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Técnicas clave de medición, Core Web Vitals y cómo acelerar al máximo la experiencia de usuario.",
           room: "Auditorio"
         },
@@ -375,8 +383,9 @@ const translations = {
           time: "18:35 - 19:15",
           duration: "40 min",
           category: "keynote",
-          title: "Arquitectura Multiplataforma Web & Mobile",
+          title: "Rompiendo las dos dimensiones: Gráficos e interacción 3D en juegos Flutter",
           speaker: "Víctor Carreras",
+          longDesc: "El desarrollo de videojuegos en Flutter ha demostrado su efectividad en entornos 2D, pero las mecánicas modernas exigen cada vez más profundidad espacial, cámaras dinámicas y elementos tridimensionales. En esta charla exploraremos cómo traspasar el plano bidimensional sin necesidad de abandonar el ecosistema para migrar a motores pesados. Analizaremos patrones de arquitectura para integrar grafos de escena 3D, la sincronización de bucles de renderizado, la mezcla de capas interactivas y cómo exprimir el rendimiento de la GPU con Impeller para construir experiencias híbridas y envolventes.", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Buenas prácticas en la articulación de soluciones corporativas multiplataforma de alta exigencia.",
           room: "Auditorio"
         },
@@ -384,8 +393,9 @@ const translations = {
           time: "19:15 - 19:55",
           duration: "40 min",
           category: "keynote",
-          title: "Tech Product Management a escala global",
+          title: "Cómo crear y crecer un club de fans como producto de éxito",
           speaker: "María Sánchez",
+          longDesc: "Si crees que gestionar un club de fans de Chappell Roan consiste solo en subir edits a TikTok y gritar en conciertos prepárate para un plot twist. Como Senior Product Manager, acostumbrada a tomar decisiones basadas en datos vengo a contaros cómo he aplicado estrategia de Producto (físico y digital) a la creación y escalado del Pink Pony Club España.\n\nVeremos cómo tratar una comunidad fan como si fuera un producto digital: desde plantear el diseño del funnel de adquisición hasta crear nuestras propias métricas de éxito. Hablaremos de partnerships estratégicos, de cómo priorizar el backlog de la comunidad basándonos en el ROI emocional, y de la estrategia de growth y retención de usuarios a través de nuestro merchandising de brilli-brilli. Además, tendremos una parte práctica para convertirte en PM de Pink Pony Club España por un día.\n\nEn esta charla, mis dos mundos colisionan para demostrar que el Product Management sirve para todo ¡Preparaos para una buena sesión de métricas y fangirleo!", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Cómo alinear visión tecnológica, producto y negocio en ecosistemas de alto impacto y escala.",
           room: "Auditorio"
         },
@@ -579,6 +589,7 @@ const translations = {
       vibeTitle: "Vibecoding Lounge · Plaça Bit",
       vibeNote: "Running alongside the talks · Limited spots, registration required",
       requestTurn: "Request a slot",
+      moreInfo: "More info",
       sessionHint: "When requesting your ticket, you'll be asked which Vibecoding Lounge session you'd like to join.",
       talks: [
         {
@@ -603,6 +614,7 @@ const translations = {
           category: "keynote",
           title: "Cloud Architecture & Modern Scalability",
           speaker: "Laura Morillo",
+          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Building reliable, scalable cloud solutions using modern Google Cloud paradigms.",
           room: "Auditorium"
         },
@@ -612,6 +624,7 @@ const translations = {
           category: "keynote",
           title: "Web Performance & Frontend",
           speaker: "Joan León",
+          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Measurement workflows, Core Web Vitals, and maximizing runtime frontend speed.",
           room: "Auditorium"
         },
@@ -629,6 +642,7 @@ const translations = {
           category: "keynote",
           title: "Cross-Platform Web & Mobile Architecture",
           speaker: "Víctor Carreras",
+          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Architectural patterns for enterprise mobile and web systems under demanding conditions.",
           room: "Auditorium"
         },
@@ -638,6 +652,7 @@ const translations = {
           category: "keynote",
           title: "Tech Product Management at Scale",
           speaker: "María Sánchez",
+          longDesc: "", // TODO: descripció completa de la ponència (si és buida, es mostra desc)
           desc: "Aligning technical roadmap, product delivery, and business scale in global ecosystems.",
           room: "Auditorium"
         },

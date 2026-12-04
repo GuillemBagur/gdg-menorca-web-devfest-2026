@@ -155,7 +155,14 @@ function renderAgenda() {
               ${evt.speaker}
             </p>` : ''}
           <p class="text-xs sm:text-sm text-gray-600 mt-1.5 leading-relaxed">${evt.desc}</p>
-          <p class="text-xs text-gray-500 mt-2">📍 ${evt.room}</p>
+          <div class="mt-2 flex flex-wrap items-center justify-between gap-3">
+            <p class="text-xs text-gray-500">📍 ${evt.room}</p>
+            ${evt.speaker ? `
+              <button type="button" onclick="openSpeakerModal('${evt.speaker}')" class="inline-flex items-center gap-1 text-xs font-bold px-3 py-1.5 rounded-lg bg-blue-50 text-blue-700 border border-blue-200 hover:bg-blue-100 transition-colors">
+                ${agenda.moreInfo}
+                <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+              </button>` : ''}
+          </div>
         </div>
       </li>
     `;
@@ -281,8 +288,16 @@ function initModal() {
     if (e.key === 'Escape') {
       closeRegisterModal();
       closeClosedModal();
+      closeSpeakerModal();
     }
   });
+
+  const speakerModal = document.getElementById('speakerModal');
+  if (speakerModal) {
+    speakerModal.addEventListener('click', (e) => {
+      if (e.target === speakerModal) closeSpeakerModal();
+    });
+  }
 
   if (form) {
     form.addEventListener('submit', (e) => {
@@ -383,6 +398,51 @@ window.openClosedModal = function() {
 
 window.closeClosedModal = function() {
   const modal = document.getElementById('closedModal');
+  if (!modal) return;
+  modal.classList.add('hidden');
+  modal.classList.remove('flex');
+  document.body.style.overflow = '';
+};
+
+// Speaker detail popup (data: agendaSection.talks + speakersSection.roles)
+const SPEAKER_ROLE_KEYS = {
+  'Laura Morillo': 'laura',
+  'Joan León': 'joan',
+  'Víctor Carreras': 'victor',
+  'María Sánchez': 'maria'
+};
+
+window.openSpeakerModal = function(speaker) {
+  const modal = document.getElementById('speakerModal');
+  if (!modal) return;
+  const dict = translations[currentLang] || translations.ca;
+  const talk = (dict.agendaSection.talks || []).find(t => t.speaker === speaker);
+  if (!talk) return;
+
+  const photo = document.getElementById('speakerModalPhoto');
+  photo.src = SPEAKER_PHOTOS[speaker] || '';
+  photo.alt = speaker;
+  document.getElementById('speakerModalName').textContent = speaker;
+  document.getElementById('speakerModalRole').textContent = dict.speakersSection.roles[SPEAKER_ROLE_KEYS[speaker]] || '';
+  document.getElementById('speakerModalTitle').textContent = talk.title;
+  document.getElementById('speakerModalMeta').textContent = `🕒 ${talk.time} · 📍 ${talk.room}`;
+
+  // Paragraphs separated by a blank line ("\n\n") in longDesc
+  const descEl = document.getElementById('speakerModalDesc');
+  descEl.innerHTML = '';
+  (talk.longDesc || talk.desc).split(/\n\s*\n/).forEach(par => {
+    const p = document.createElement('p');
+    p.textContent = par.trim();
+    descEl.appendChild(p);
+  });
+
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
+  document.body.style.overflow = 'hidden';
+};
+
+window.closeSpeakerModal = function() {
+  const modal = document.getElementById('speakerModal');
   if (!modal) return;
   modal.classList.add('hidden');
   modal.classList.remove('flex');
